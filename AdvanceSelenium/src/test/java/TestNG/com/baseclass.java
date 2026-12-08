@@ -27,7 +27,7 @@ public class baseclass {
 	 
 		@BeforeSuite
 		public void configBS() throws Throwable {
-			//dlib.createToDatabase("jdbc:mysql://localhost:3306/mydb","root","root");
+			dlib.createToDatabase("jdbc:mysql://localhost:3306/mydb","root","root");
 			System.out.println("===connected to database===");
 		}
 		
