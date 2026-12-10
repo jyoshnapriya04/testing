@@ -59,10 +59,10 @@ public class Homepage {
 
 		// 2. Locate and interact with the profile icon
 		WebElement profile = driver.findElement(By.xpath("//img[@src='themes/softed/images/user.PNG']"));
-		ActionUtility act = new ActionUtility();
-		act.ActionUtils(driver);
+		ActionUtility act = new ActionUtility(driver);
+		//act.ActionUtils(driver);
 		act.mouseHoverElement(profile);
-		act.clickElement(profile); // Note: You may not need both hover and click depending on how the Vtiger menu
+		act.clickElement(profile); // Note: You may notActionUtility need both hover and click depending on how the Vtiger menu
 									// triggers
 
 		// 3. Wait for and click Sign Out

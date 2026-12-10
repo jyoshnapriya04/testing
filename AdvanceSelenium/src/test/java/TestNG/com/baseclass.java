@@ -49,7 +49,7 @@ public class baseclass {
 //	@BeforeMethod
 //	public void configBM() {
 //    //String username=  ;
-//	 
+//	  
 //	}
 	@BeforeMethod
 	public void configBM() throws Throwable {

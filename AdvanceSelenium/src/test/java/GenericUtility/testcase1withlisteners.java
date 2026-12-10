@@ -31,7 +31,7 @@ import pompage.orgpage;
 	        FileUtility fLib = new FileUtility();
 	        JavaUtility jLib = new JavaUtility();
 	        WebDriverUtilites wLib = new WebDriverUtilites();
-	        ActionUtility aLib = new ActionUtility();
+	        ActionUtility aLib = new ActionUtility(null);
 	        UtilityClassObject uco=new UtilityClassObject();
 	        
 	        String propertypath="C:\\Users\\DELL\\OneDrive\\Desktop\\data\\commondata.properties";

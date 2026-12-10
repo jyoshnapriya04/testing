@@ -2,6 +2,7 @@
 package genericUtitlites;
 
 import org.openqa.selenium.WebDriver;
+
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 
@@ -9,10 +10,9 @@ public class ActionUtility {
 	
 	Actions actions=null;
 	
-	//mouse actions
-	public void ActionUtils(WebDriver driver) {
-        actions = new Actions(driver);
-    }
+	public ActionUtility(WebDriver driver) {
+	    actions = new Actions(driver);
+	}
 	
 	public void clickAtCurrentLocation() {
         actions.click().perform();
