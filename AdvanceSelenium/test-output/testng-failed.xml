@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="GenericUtility.testcase1withlisteners">
+      <class name="practicesel.realselwithcmdlineTest">
         <methods>
-          <include name="CreateOrganisation"/>
+          <include name="Cmdline"/>
         </methods>
-      </class> <!-- GenericUtility.testcase1withlisteners -->
+      </class> <!-- practicesel.realselwithcmdlineTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
